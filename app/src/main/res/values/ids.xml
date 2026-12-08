@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="vertical" />
+    <item type="id" name="horizontal" />
+    <item type="id" name="cell1" />
+    <item type="id" name="cell2" />
+    <item type="id" name="cell3" />
+    <item type="id" name="cell4" />
+    <item type="id" name="cell5" />
+    <item type="id" name="cell6" />
+    <item type="id" name="cell7" />
+    <item type="id" name="icon" />
+    <item type="id" name="name" />
+    <item type="id" name="description" />
+    <item type="id" name="listitem" />
+    <item type="id" name="drag_layer" />
+    <item type="id" name="workspace" />
+    <item type="id" name="menudrawer" />
+    <item type="id" name="menumanager" />
+    <item type="id" name="shortcut_zone" />
+    <item type="id" name="delete_zone" />
+    <item type="id" name="widget_preview" />
+    <item type="id" name="homescreen_edit" />
+    <item type="id" name="homescreen_edit_leftbtn" />
+    <item type="id" name="homescreen_edit_rightbtn" />
+    <item type="id" name="homescreen_edit_centerbtn" />
+    <item type="id" name="title" />
+    <item type="id" name="summary" />
+    <item type="id" name="checkbox" />
+    <item type="id" name="folder_close" />
+    <item type="id" name="folder_content" />
+    <item type="id" name="label" />
+    <item type="id" name="folder_name" />
+    <item type="id" name="text" />
+    <item type="id" name="btn" />
+    <item type="id" name="widget_search" />
+    <item type="id" name="search_plate" />
+    <item type="id" name="search_src_text" />
+    <item type="id" name="search_voice_btn" />
+</resources>

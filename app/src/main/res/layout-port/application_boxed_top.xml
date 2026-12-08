@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sec.android.app.twlauncher.MenuItemView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/menu_top_item_height">
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/icon"
+        android:layout_width="@dimen/menu_app_icon_size"
+        android:layout_height="@dimen/menu_app_icon_size"
+        android:scaleType="centerInside"/>
+    <TextView
+        android:textSize="13.34dp"
+        android:textColor="#ffffffff"
+        android:ellipsize="marquee"
+        android:gravity="top|center_horizontal"
+        android:id="@+id/name"
+        android:paddingLeft="0dp"
+        android:paddingTop="4dp"
+        android:paddingRight="0dp"
+        android:paddingBottom="0dp"
+        android:fadingEdge="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:shadowColor="#ff000000"
+        android:shadowRadius="2"/>
+</com.sec.android.app.twlauncher.MenuItemView>

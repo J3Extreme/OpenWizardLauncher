@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<theme_map>
+    <!-- Phone / Dialer -->
+    <app package="com.sec.android.app.dialertab" icon="phone" bg="mainmenu_icon_dial_bg" />
+    <app package="com.android.dialer" icon="phone" bg="mainmenu_icon_dial_bg" />
+    <app package="com.google.android.dialer" icon="phone" bg="mainmenu_icon_dial_bg" />
+    <app package="com.samsung.android.dialer" icon="phone" bg="mainmenu_icon_dial_bg" />
+    <app package="com.samsung.android.incallui" icon="phone" bg="mainmenu_icon_dial_bg" />
+
+    <!-- Contacts -->
+    <app package="com.android.contacts" icon="contacts" bg="mainmenu_icon_contact_bg" />
+    <app package="com.google.android.contacts" icon="contacts" bg="mainmenu_icon_contact_bg" />
+    <app package="com.samsung.android.contacts" icon="contacts" bg="mainmenu_icon_contact_bg" />
+
+    <!-- Messages / MMS -->
+    <app package="com.android.mms" icon="mms" bg="mainmenu_icon_message_bg" />
+    <app package="com.google.android.apps.messaging" icon="mms" bg="mainmenu_icon_message_bg" />
+    <app package="com.samsung.android.messaging" icon="mms" bg="mainmenu_icon_message_bg" />
+
+    <!-- Browser -->
+    <app package="com.android.browser" icon="browser" bg="mainmenu_icon_browser_bg" />
+    <app package="com.android.chrome" icon="browser" bg="mainmenu_icon_browser_bg" />
+    <app package="com.sec.android.app.sbrowser" icon="browser" bg="mainmenu_icon_browser_bg" />
+
+    <!-- Gmail & Email -->
+    <app package="com.google.android.gm" icon="gmail" bg="mainmenu_icon_gmail_bg" />
+    <app package="com.android.email" icon="email" bg="mainmenu_icon_email_bg" />
+    <app package="com.samsung.android.email" icon="email" bg="mainmenu_icon_email_bg" />
+    <app package="com.google.android.email" icon="email" bg="mainmenu_icon_email_bg" />
+
+    <!-- Play Store / Market -->
+    <app package="com.android.vending" icon="playstore" bg="mainmenu_icon_market_bg" />
+
+    <!-- Settings -->
+    <app package="com.android.settings" icon="settings" bg="mainmenu_icon_setting_bg" />
+
+    <!-- Camera -->
+    <app package="com.sec.android.app.camera" icon="camera" bg="mainmenu_icon_camera_bg" />
+    <app package="com.android.camera" icon="camera" bg="mainmenu_icon_camera_bg" />
+    <app package="com.android.camera2" icon="camera" bg="mainmenu_icon_camera_bg" />
+    <app package="com.google.android.GoogleCamera" icon="camera" bg="mainmenu_icon_camera_bg" />
+    <app package="com.samsung.android.camera" icon="camera" bg="mainmenu_icon_camera_bg" />
+
+    <!-- Gallery / Photos -->
+    <app package="com.cooliris.media" icon="gallery" bg="mainmenu_icon_gallery_bg" />
+    <app package="com.sec.android.gallery3d" icon="gallery" bg="mainmenu_icon_gallery_bg" />
+    <app package="com.android.gallery3d" icon="gallery" bg="mainmenu_icon_gallery_bg" />
+    <app package="com.google.android.apps.photos" icon="gallery" bg="mainmenu_icon_gallery_bg" />
+    <app package="com.samsung.android.gallery3d" icon="gallery" bg="mainmenu_icon_gallery_bg" />
+
+    <!-- Calculator -->
+    <app package="com.sec.android.app.calculator" icon="calculator" bg="mainmenu_icon_calculator_bg" />
+    <app package="com.android.calculator2" icon="calculator" bg="mainmenu_icon_calculator_bg" />
+    <app package="com.google.android.calculator" icon="calculator" bg="mainmenu_icon_calculator_bg" />
+    <app package="com.sec.android.app.popupcalculator" icon="calculator" bg="mainmenu_icon_calculator_bg" />
+
+    <!-- Calendar -->
+    <app package="com.android.calendar" icon="calendar" bg="mainmenu_icon_task_bg" />
+    <app package="com.google.android.calendar" icon="calendar" bg="mainmenu_icon_task_bg" />
+    <app package="com.samsung.android.calendar" icon="calendar" bg="mainmenu_icon_task_bg" />
+
+    <!-- Clock / Alarm -->
+    <app package="com.sec.android.app.clockpackage" icon="clock" bg="mainmenu_icon_clock_bg" />
+    <app package="com.sec.android.app.alarm" icon="clock" bg="mainmenu_icon_alarm_bg" />
+    <app package="com.android.deskclock" icon="clock" bg="mainmenu_icon_clock_bg" />
+    <app package="com.google.android.deskclock" icon="clock" bg="mainmenu_icon_clock_bg" />
+    <app package="com.sec.android.app.popupclock" icon="clock" bg="mainmenu_icon_clock_bg" />
+
+    <!-- Maps -->
+    <app package="com.google.android.apps.maps" icon="maps" bg="mainmenu_icon_googlemap_bg" />
+
+    <!-- YouTube -->
+    <app package="com.google.android.youtube" icon="youtube" bg="mainmenu_icon_youtube_bg" />
+
+    <!-- Google Search / Google App -->
+    <app package="com.google.android.googlequicksearchbox" icon="googleapp" bg="mainmenu_icon_market_bg" />
+
+    <!-- Google Chat / Talk -->
+    <app package="com.google.android.talk" icon="googlechat" bg="mainmenu_icon_googletalk_bg" />
+
+    <!-- Music -->
+    <app package="com.sec.android.app.music" icon="music" bg="mainmenu_icon_music_bg" />
+    <app package="com.android.music" icon="music" bg="mainmenu_icon_music_bg" />
+    <app package="com.google.android.music" icon="music" bg="mainmenu_icon_music_bg" />
+    <app package="com.samsung.android.app.music" icon="music" bg="mainmenu_icon_music_bg" />
+
+    <!-- Video -->
+    <app package="com.sec.android.app.videoplayer" icon="video" bg="mainmenu_icon_movieplayer_bg" />
+    <app package="com.samsung.app.video.editor" icon="video" bg="mainmenu_icon_videostudio_bg" />
+
+    <!-- MyFiles / File Manager -->
+    <app package="com.sec.android.app.myfiles" icon="myfiles" bg="mainmenu_icon_myfiles_bg" />
+    <app package="com.android.documentsui" icon="myfiles" bg="mainmenu_icon_myfiles_bg" />
+    <app package="com.samsung.android.app.myfiles" icon="myfiles" bg="mainmenu_icon_myfiles_bg" />
+
+    <!-- Voice Recorder -->
+    <app package="com.sec.android.app.voicerecorder" icon="voicerecorder" bg="mainmenu_icon_voicerecorder_bg" />
+    <app package="com.samsung.android.voicerecorder" icon="voicerecorder" bg="mainmenu_icon_voicerecorder_bg" />
+
+    <!-- FM Radio -->
+    <app package="com.sec.android.app.fm" icon="fmradio" bg="mainmenu_icon_fmradio_bg" />
+
+    <!-- Memo / Notes -->
+    <app package="com.sec.android.app.memo" icon="memo" bg="mainmenu_icon_memo_bg" />
+    <app package="com.samsung.android.app.notes" icon="memo" bg="mainmenu_icon_memo_bg" />
+
+    <!-- Write and Go -->
+    <app package="com.sec.android.app.writeandgo" icon="writeandgo" bg="mainmenu_icon_writeandgo_bg" />
+
+    <!-- Mini Diary -->
+    <app package="com.sec.android.app.minidiary" icon="minidiary" bg="mainmenu_icon_minidiary_bg" />
+
+    <!-- AllShare / DLNA -->
+    <app package="com.sec.android.app.dlna" icon="allshare" bg="mainmenu_icon_allshare_bg" />
+
+    <!-- Daily Briefing -->
+    <app package="com.sec.android.widgetapp.infoalarm" icon="dailybreifing" bg="mainmenu_icon_daily_birefing_bg" />
+
+    <!-- Social Hub -->
+    <app package="com.sec.android.app.unifiedinbox" icon="socialhub" bg="mainmenu_icon_social_hub_bg" />
+
+    <!-- Galaxy Store / Samsung Apps -->
+    <app package="com.sec.android.app.samsungapps" icon="galaxystore" bg="mainmenu_icon_samsungapps_bg" />
+
+    <!-- SIM Toolkit / STK -->
+    <app package="com.android.stk" icon="stk" bg="mainmenu_icon_simtoolkit_bg" />
+</theme_map>

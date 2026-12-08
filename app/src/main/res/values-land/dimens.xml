@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="search_widget_inset">19dp</dimen>
+    <dimen name="gesture_thumbnail_inset">8dp</dimen>
+    <dimen name="gesture_thumbnail_size">64dp</dimen>
+    <dimen name="cell_width">106dp</dimen>
+    <dimen name="cell_height">74dp</dimen>
+    <dimen name="cell_top">0dp</dimen>
+    <dimen name="menu_item_height">71.34dp</dimen>
+    <dimen name="menu_item_vertical_space">0dp</dimen>
+    <dimen name="menu_item_top_space">1.34dp</dimen>
+    <dimen name="menu_top_offset">0dp</dimen>
+    <dimen name="menu_top_offset2">3.34dp</dimen>
+    <dimen name="menu_topapp_top_offset">8.67dp</dimen>
+    <dimen name="menu_top_item_height">60.67dp</dimen>
+    <dimen name="menu_top_item_width">81.34dp</dimen>
+    <dimen name="menu_edit_left_offset2">17.34dp</dimen>
+    <dimen name="menu_edit_left_offset">24.67dp</dimen>
+    <dimen name="menu_edit_top_offset">-3.34dp</dimen>
+    <dimen name="menu_item_icon_width">53.34dp</dimen>
+    <dimen name="menu_item_focus_margin">2dp</dimen>
+    <dimen name="menu_app_icon_size">44dp</dimen>
+    <dimen name="menu_lr_padding">0dp</dimen>
+    <dimen name="homescreenedit_top_offset">70.67dp</dimen>
+    <dimen name="homescreenedit_left_margin">12.67dp</dimen>
+    <dimen name="homescreenedit_gap">5.34dp</dimen>
+    <dimen name="homescreenedit_item_bg_width">168dp</dimen>
+    <dimen name="homescreenedit_item_bg_height">117.34dp</dimen>
+    <dimen name="homescreenedit_item_top_offset">1.34dp</dimen>
+    <dimen name="homescreenedit_item_left_offset">2dp</dimen>
+    <dimen name="homescreenedit_delete_icon_top_offset">-5.34dp</dimen>
+    <dimen name="homescreenedit_delete_icon_right_offset">1.34dp</dimen>
+    <dimen name="workspace_pageindicator_top">6.67dp</dimen>
+    <dimen name="pageindicator_gap1">11.34dp</dimen>
+</resources>

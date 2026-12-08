@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="direction">
+        <enum name="vertical" value="0" />
+        <enum name="horizontal" value="1" />
+    </attr>
+    <attr name="defaultScreen" format="integer" />
+    <attr name="cellWidth" format="dimension" />
+    <attr name="cellHeight" format="dimension" />
+    <attr name="longAxisStartPadding" format="dimension" />
+    <attr name="longAxisEndPadding" format="dimension" />
+    <attr name="shortAxisStartPadding" format="dimension" />
+    <attr name="shortAxisEndPadding" format="dimension" />
+    <attr name="shortAxisCells" format="integer" />
+    <attr name="longAxisCells" format="integer" />
+    <attr name="className" format="string" />
+    <attr name="packageName" format="string" />
+    <attr name="screen" format="string" />
+    <attr name="x" format="string" />
+    <attr name="y" format="string" />
+    <attr name="spanX" format="string" />
+    <attr name="spanY" format="string" />
+    <attr name="icon" format="reference" />
+    <attr name="title" format="reference" />
+    <attr name="uri" format="string" />
+
+    <declare-styleable name="CellLayout">
+        <attr name="cellWidth" />
+        <attr name="cellHeight" />
+        <attr name="longAxisStartPadding" />
+        <attr name="longAxisEndPadding" />
+        <attr name="shortAxisStartPadding" />
+        <attr name="shortAxisEndPadding" />
+        <attr name="shortAxisCells" />
+        <attr name="longAxisCells" />
+    </declare-styleable>
+
+    <declare-styleable name="DeleteZone">
+        <attr name="direction" />
+    </declare-styleable>
+
+    <declare-styleable name="Favorite">
+        <attr name="className" />
+        <attr name="packageName" />
+        <attr name="screen" />
+        <attr name="x" />
+        <attr name="y" />
+        <attr name="spanX" />
+        <attr name="spanY" />
+        <attr name="icon" />
+        <attr name="title" />
+        <attr name="uri" />
+    </declare-styleable>
+
+    <declare-styleable name="TopApp">
+        <attr name="className" />
+        <attr name="packageName" />
+    </declare-styleable>
+
+    <declare-styleable name="MainApp">
+        <attr name="className" />
+        <attr name="packageName" />
+        <attr name="screen" />
+    </declare-styleable>
+
+    <declare-styleable name="Workspace">
+        <attr name="defaultScreen" />
+    </declare-styleable>
+</resources>
